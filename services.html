@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Services - Stackly Finance Consulting</title>
+  <meta name="description" content="Explore our financial consulting options including wealth management, tax audit structures, growth advisory, and our interactive investment compound interest calculator.">
+  
+  <!-- Boxicons CDN -->
+  <link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- HEADER / NAVBAR -->
+  <header class="header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo" id="nav-logo">
+        <img src="images/logo.webp" alt="Stackly Logo" class="logo-img">
+      </a>
+      
+      <nav class="nav-links" id="nav-menu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="services.html" class="nav-link active">Services</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      
+      <div class="header-action">
+        <a href="#" class="login-link">Login</a>
+        <a href="contact.html" class="btn btn-outline" style="padding: 0.6rem 1.5rem; border-radius: 12px;" id="nav-cta">Get Consultation</a>
+      </div>
+      
+      <div class="hamburger" id="nav-toggle" aria-label="Toggle Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="container">
+      <h1>Our <span>Services</span></h1>
+      <div class="breadcrumbs">
+        <a href="index.html">Home</a> &nbsp;/&nbsp; <span>Services</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- IN-DEPTH SERVICES BREAKDOWN -->
+  <section class="services-prev section-padding reveal">
+    <div class="container services-detail-grid">
+      <!-- Service Row 1 -->
+      <div class="service-row" id="serv-det-1">
+        <div class="service-detail-info">
+          <span class="accent-text">Asset Preservation</span>
+          <h2>Wealth & Asset Management Advisory</h2>
+          <p>We provide comprehensive wealth advisory for high-net-worth families, executives, and individuals. Our solutions ensure long-term wealth preservation and calculated growth through disciplined market allocation, alternative assets, and risk profiling.</p>
+          <div class="service-features-list">
+            <div class="service-feature"><i class="bx bx-check-circle service-feature-icon"></i> Customized Asset Allocation</div>
+            <div class="service-feature"><i class="bx bx-check-circle service-feature-icon"></i> Estate & Legacy Planning</div>
+            <div class="service-feature"><i class="bx bx-check-circle service-feature-icon"></i> Alternative Asset Allocation</div>
+            <div class="service-feature"><i class="bx bx-check-circle service-feature-icon"></i> Retirement Security Auditing</div>
+          </div>
+        </div>
+        <div class="service-detail-img-col">
+          <img src="images/consulting.webp" alt="Wealth Management Session" class="service-detail-img" loading="lazy">
+        </div>
+      </div>
+
+      <!-- Service Row 2 -->
+      <div class="service-row" id="serv-det-2">
+        <div class="service-detail-img-col">
+          <img src="images/hero_bg.webp" alt="Corporate Advisory Presentation" class="service-detail-img" loading="lazy">
+        </div>
+        <div class="service-detail-info">
+          <span class="accent-text">Corporate Scale</span>
+          <h2>Corporate Advisory & Growth Capital</h2>
+          <p>Optimize your business's financial health, capital allocation structures, and growth operations. We work directly with CFOs and board directors on transaction strategy, debt restructuring, cash flow optimizations, and risk mitigation.</p>
+          <div class="service-features-list">
+            <div class="service-feature"><i class="bx bx-check-circle service-feature-icon"></i> Capital Raising & Valuation</div>
+            <div class="service-feature"><i class="bx bx-check-circle service-feature-icon"></i> Restructuring & Mergers</div>
+            <div class="service-feature"><i class="bx bx-check-circle service-feature-icon"></i> Cash Reserve Optimization</div>
+            <div class="service-feature"><i class="bx bx-check-circle service-feature-icon"></i> Treasury Risk Management</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Service Row 3 -->
+      <div class="service-row" id="serv-det-3">
+        <div class="service-detail-info">
+          <span class="accent-text">Tax Structural Audits</span>
+          <h2>Tax Optimization & Compliance Strategy</h2>
+          <p>Navigating global regulatory rules and tax changes is challenging. Our tax attorneys and certified accountants design structures that ensure strict adherence to state and federal compliance guidelines while maximizing legal tax saving structures.</p>
+          <div class="service-features-list">
+            <div class="service-feature"><i class="bx bx-check-circle service-feature-icon"></i> Corporate Deduction Auditing</div>
+            <div class="service-feature"><i class="bx bx-check-circle service-feature-icon"></i> International Tax Shelters</div>
+            <div class="service-feature"><i class="bx bx-check-circle service-feature-icon"></i> Regulatory Audit Defense</div>
+            <div class="service-feature"><i class="bx bx-check-circle service-feature-icon"></i> R&D Tax Credit Optimization</div>
+          </div>
+        </div>
+        <div class="service-detail-img-col">
+          <img src="images/consulting.webp" alt="Tax Consulting Workspace" class="service-detail-img" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERACTIVE INVESTMENT CALCULATOR -->
+  <section class="process section-padding reveal" style="background-color: var(--bg-secondary);">
+    <div class="container">
+      <div class="text-center">
+        <span class="accent-text">Growth Simulator</span>
+        <h2 class="section-title">Compound <span>Interest Calculator</span></h2>
+        <p class="section-desc">Drag the sliders below to simulate your wealth growth patterns based on compound interest projections.</p>
+      </div>
+
+      <div class="calculator-box">
+        <div class="calc-inputs">
+          <!-- Initial Deposit -->
+          <div class="input-group">
+            <label for="calc-amount">Initial Investment: <span id="label-amount">$50,000</span></label>
+            <input type="range" id="calc-amount" min="10000" max="1000000" step="5000" value="50000" class="range-slider">
+          </div>
+
+          <!-- Growth Rate -->
+          <div class="input-group">
+            <label for="calc-rate">Expected Annual Return: <span id="label-rate">8.0%</span></label>
+            <input type="range" id="calc-rate" min="2" max="25" step="0.5" value="8" class="range-slider">
+          </div>
+
+          <!-- Years -->
+          <div class="input-group">
+            <label for="calc-years">Investment Period: <span id="label-years">10 Years</span></label>
+            <input type="range" id="calc-years" min="1" max="30" step="1" value="10" class="range-slider">
+          </div>
+        </div>
+
+        <div class="calc-results">
+          <div class="calc-results-title">Estimated Future Balance</div>
+          <div class="calc-amount" id="result-amount">$107,946</div>
+          
+          <div class="calc-breakdown">
+            <div class="breakdown-item">
+              <h4>Total Invested</h4>
+              <p id="result-invested">$50,000</p>
+            </div>
+            <div class="breakdown-item">
+              <h4>Interest Earned</h4>
+              <p style="color: var(--accent-green);" id="result-interest">$57,946</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING TIER SECTION -->
+  <section class="why-us section-padding reveal">
+    <div class="container">
+      <div class="text-center">
+        <span class="accent-text">Pricing & Consulting Packages</span>
+        <h2 class="section-title">Simple, <span>Transparent Plans</span></h2>
+        <p class="section-desc">Choose a consulting plan that aligns with your scale. No setup fees, cancel anytime.</p>
+      </div>
+
+      <!-- Monthly/Annual Billing Switch -->
+      <div class="pricing-toggle-wrapper">
+        <span class="pricing-toggle-btn active billing-label">Monthly</span>
+        <label class="switch">
+          <input type="checkbox" id="billing-checkbox" aria-label="Toggle annual billing">
+          <span class="slider"></span>
+        </label>
+        <span class="pricing-toggle-btn billing-label">Annually <span style="font-size: 0.8rem; background-color: var(--accent-green-muted); color: var(--accent-green); padding: 0.2rem 0.5rem; border-radius: 10px; margin-left: 0.25rem;">Save 20%</span></span>
+      </div>
+
+      <div class="pricing-grid">
+        <!-- Plan 1 -->
+        <div class="pricing-card" id="price-card-basic">
+          <h3>Basic Advisory</h3>
+          <div class="pricing-price" id="price-basic">$199<span>/month</span></div>
+          <div class="pricing-features">
+            <div class="pricing-feature-item"><i class="bx bx-check"></i> Quarterly asset review checks</div>
+            <div class="pricing-feature-item"><i class="bx bx-check"></i> Standard tax consulting support</div>
+            <div class="pricing-feature-item"><i class="bx bx-check"></i> Online portal client support</div>
+            <div class="pricing-feature-item muted"><i class="bx bx-x"></i> Dedicated senior advisory lead</div>
+            <div class="pricing-feature-item muted"><i class="bx bx-x"></i> Automated portfolio rebalancing</div>
+          </div>
+          <a href="contact.html" class="btn btn-secondary">Get Basic Plan</a>
+        </div>
+
+        <!-- Plan 2 -->
+        <div class="pricing-card featured" id="price-card-pro">
+          <span class="pricing-popular-tag">MOST POPULAR</span>
+          <h3>Growth Advisory</h3>
+          <div class="pricing-price" id="price-pro">$499<span>/month</span></div>
+          <div class="pricing-features">
+            <div class="pricing-feature-item"><i class="bx bx-check"></i> Monthly portfolio growth audits</div>
+            <div class="pricing-feature-item"><i class="bx bx-check"></i> Advanced corporate tax structuring</div>
+            <div class="pricing-feature-item"><i class="bx bx-check"></i> Dedicated senior advisory lead</div>
+            <div class="pricing-feature-item"><i class="bx bx-check"></i> Automated portfolio rebalancing</div>
+            <div class="pricing-feature-item muted"><i class="bx bx-x"></i> Direct board meeting strategy</div>
+          </div>
+          <a href="contact.html" class="btn btn-primary">Get Growth Plan</a>
+        </div>
+
+        <!-- Plan 3 -->
+        <div class="pricing-card" id="price-card-enterprise">
+          <h3>Enterprise Strategy</h3>
+          <div class="pricing-price" id="price-enterprise">$999<span>/month</span></div>
+          <div class="pricing-features">
+            <div class="pricing-feature-item"><i class="bx bx-check"></i> Weekly/on-demand audit consulting</div>
+            <div class="pricing-feature-item"><i class="bx bx-check"></i> Unlimited entity tax shell support</div>
+            <div class="pricing-feature-item"><i class="bx bx-check"></i> Full fiduciary board representative</div>
+            <div class="pricing-feature-item"><i class="bx bx-check"></i> Direct integration API services</div>
+            <div class="pricing-feature-item"><i class="bx bx-check"></i> Core capital restructure support</div>
+          </div>
+          <a href="contact.html" class="btn btn-secondary">Get Enterprise Plan</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <a href="index.html" class="logo" style="margin-bottom: 1.5rem;" id="footer-logo">
+          <img src="images/logo.webp" alt="Stackly Logo" class="logo-img">
+        </a>
+        <p>Stackly provides regulated financial planning, tax structuring advice, and wealth management support to grow and protect your capital assets globally.</p>
+        <div class="social-links">
+          <a href="#" class="social-icon" aria-label="Twitter"><i class="bx bxl-twitter"></i></a>
+          <a href="#" class="social-icon" aria-label="LinkedIn"><i class="bx bxl-linkedin"></i></a>
+          <a href="#" class="social-icon" aria-label="Facebook"><i class="bx bxl-facebook"></i></a>
+        </div>
+      </div>
+      
+      <div class="footer-col">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Our Services</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-col">
+        <h3>Services</h3>
+        <ul>
+          <li><a href="services.html">Wealth Management</a></li>
+          <li><a href="services.html">Tax Strategy</a></li>
+          <li><a href="services.html">Corporate Finance</a></li>
+          <li><a href="services.html">Capital advisory</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-col footer-newsletter">
+        <h3>Weekly Newsletter</h3>
+        <p>Get instant updates on market trends, tax updates, and regulatory filings.</p>
+        <form id="footerNewsletterForm">
+          <input type="email" placeholder="Email Address" required aria-label="Footer Email">
+          <button type="submit" class="btn btn-primary" style="width: 100%;">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Stackly Consulting Group. All rights reserved.</p>
+      <p>Licensed & Regulated by Financial Conduct Authority.</p>
+    </div>
+  </footer>
+
+  <!-- JS Scripts -->
+  <script src="js/script.js"></script>
+</body>
+</html>

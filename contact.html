@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - Stackly Finance Consulting</title>
+  <meta name="description" content="Get in touch with our expert financial advisors. Submit an inquiry or explore our frequently asked questions about wealth advisory and tax audit compliance.">
+  
+  <!-- Boxicons CDN -->
+  <link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- HEADER / NAVBAR -->
+  <header class="header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo" id="nav-logo">
+        <img src="images/logo.webp" alt="Stackly Logo" class="logo-img">
+      </a>
+      
+      <nav class="nav-links" id="nav-menu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="contact.html" class="nav-link active">Contact</a>
+      </nav>
+      
+      <div class="header-action">
+        <a href="#" class="login-link">Login</a>
+        <a href="contact.html" class="btn btn-outline" style="padding: 0.6rem 1.5rem; border-radius: 12px;" id="nav-cta">Get Consultation</a>
+      </div>
+      
+      <div class="hamburger" id="nav-toggle" aria-label="Toggle Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="container">
+      <h1>Contact <span>Us</span></h1>
+      <div class="breadcrumbs">
+        <a href="index.html">Home</a> &nbsp;/&nbsp; <span>Contact</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT GRID SECTION -->
+  <section class="services-prev section-padding reveal">
+    <div class="container contact-grid">
+      <!-- Info Column -->
+      <div class="contact-info-col">
+        <div>
+          <span class="accent-text">Get in Touch</span>
+          <h2 style="font-size: 2.25rem; font-weight: 700; margin-bottom: 1rem;">Speak With An Advisor Today</h2>
+          <p style="color: var(--text-secondary);">Have questions about portfolio management, corporate restructuring, or tax audit compliance? Submit your inquiry, and an expert consultant will reach out to schedule your introduction session.</p>
+        </div>
+
+        <div class="contact-details">
+          <div class="contact-item" id="contact-detail-phone">
+            <div class="contact-item-icon"><i class="bx bx-phone-call"></i></div>
+            <div class="contact-item-text">
+              <h4>Phone Inquiry</h4>
+              <p>+1 (800) 555-BULL</p>
+            </div>
+          </div>
+          
+          <div class="contact-item" id="contact-detail-email">
+            <div class="contact-item-icon"><i class="bx bx-envelope"></i></div>
+            <div class="contact-item-text">
+              <h4>Email Support</h4>
+              <p>advisory@stackly.com</p>
+            </div>
+          </div>
+          
+          <div class="contact-item" id="contact-detail-address">
+            <div class="contact-item-icon"><i class="bx bx-map"></i></div>
+            <div class="contact-item-text">
+              <h4>Our Headquarters</h4>
+              <p>100 Wall Street, Suite 2400, New York, NY 10005</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Custom Map Mockup -->
+        <div class="map-mockup">
+          <div class="map-canvas">
+            <div class="map-grid-overlay"></div>
+            <div class="map-pin"></div>
+            <div class="map-card">
+              <h4>Stackly Headquarters</h4>
+              <p>100 Wall St, New York, NY 10005</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Form Column -->
+      <div class="contact-form-box">
+        <h3>Submit An Inquiry</h3>
+        <form id="contactForm">
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="form-name">Full Name *</label>
+              <input type="text" id="form-name" required placeholder="John Doe">
+            </div>
+            
+            <div class="form-group">
+              <label for="form-email">Business Email *</label>
+              <input type="email" id="form-email" required placeholder="john@company.com">
+            </div>
+          </div>
+
+          <div class="form-group full-width" style="margin-bottom: 1.5rem;">
+            <label for="form-subject">Subject</label>
+            <input type="text" id="form-subject" placeholder="Select Subject Area (e.g. Wealth Management)">
+          </div>
+
+          <div class="form-group full-width" style="margin-bottom: 2rem;">
+            <label for="form-message">Message *</label>
+            <textarea id="form-message" required placeholder="Describe your advisory needs..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width: 100%; border-radius: 12px;" id="form-submit-btn">Send Message <i class="bx bx-paper-plane"></i></button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ ACCORDION SECTION -->
+  <section class="process section-padding reveal" style="background-color: var(--bg-secondary);">
+    <div class="container">
+      <div class="text-center">
+        <span class="accent-text">Common Questions</span>
+        <h2 class="section-title">Frequently Asked <span>Questions</span></h2>
+        <p class="section-desc">Find quick answers to common inquiries regarding onboarding, fiduciary rules, and our fee architecture.</p>
+      </div>
+
+      <div class="faq-box">
+        <div class="faq-list">
+          <!-- FAQ 1 -->
+          <div class="faq-item" id="faq-1">
+            <div class="faq-question">
+              <span>What are your consulting fees?</span>
+              <div class="faq-icon"><i class="bx bx-plus"></i></div>
+            </div>
+            <div class="faq-answer">
+              <p>We believe in absolute cost transparency. Our advisory services are offered on either a flat monthly consulting fee basis (starting at $199/mo for basic plans) or an Assets Under Management (AUM) fee basis (typically 0.65% to 0.95% annually depending on volume). We do not charge transaction commission or backend fees.</p>
+            </div>
+          </div>
+
+          <!-- FAQ 2 -->
+          <div class="faq-item" id="faq-2">
+            <div class="faq-question">
+              <span>Are you registered as a fiduciary?</span>
+              <div class="faq-icon"><i class="bx bx-plus"></i></div>
+            </div>
+            <div class="faq-answer">
+              <p>Yes, Stackly is a registered investment advisor (RIA) regulated by the Securities and Exchange Commission (SEC). Under fiduciary law, we are legally required to always put client objectives and best financial interests first, completely eliminating product sales commission conflicts.</p>
+            </div>
+          </div>
+
+          <!-- FAQ 3 -->
+          <div class="faq-item" id="faq-3">
+            <div class="faq-question">
+              <span>How does the onboarding process work?</span>
+              <div class="faq-icon"><i class="bx bx-plus"></i></div>
+            </div>
+            <div class="faq-answer">
+              <p>Our onboarding has three simple steps: 1) A free 30-minute discovery call to analyze your assets, 2) An audit and design presentation of a proposed capital roadmap, and 3) A structured transfer process where we handle all account rebalancing and compliance setups on your behalf.</p>
+            </div>
+          </div>
+
+          <!-- FAQ 4 -->
+          <div class="faq-item" id="faq-4">
+            <div class="faq-question">
+              <span>Can you help restructure corporate tax liabilities?</span>
+              <div class="faq-icon"><i class="bx bx-plus"></i></div>
+            </div>
+            <div class="faq-answer">
+              <p>Absolutely. Our specialized corporate consulting team works directly with business founders and CFOs on tax write-offs, depreciation schedules, R&D credits, and international tax optimization strategies to ensure compliance while maximizing bottom-line capital retention.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <a href="index.html" class="logo" style="margin-bottom: 1.5rem;" id="footer-logo">
+          <img src="images/logo.webp" alt="Stackly Logo" class="logo-img">
+        </a>
+        <p>Stackly provides regulated financial planning, tax structuring advice, and wealth management support to grow and protect your capital assets globally.</p>
+        <div class="social-links">
+          <a href="#" class="social-icon" aria-label="Twitter"><i class="bx bxl-twitter"></i></a>
+          <a href="#" class="social-icon" aria-label="LinkedIn"><i class="bx bxl-linkedin"></i></a>
+          <a href="#" class="social-icon" aria-label="Facebook"><i class="bx bxl-facebook"></i></a>
+        </div>
+      </div>
+      
+      <div class="footer-col">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Our Services</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-col">
+        <h3>Services</h3>
+        <ul>
+          <li><a href="services.html">Wealth Management</a></li>
+          <li><a href="services.html">Tax Strategy</a></li>
+          <li><a href="services.html">Corporate Finance</a></li>
+          <li><a href="services.html">Capital advisory</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-col footer-newsletter">
+        <h3>Weekly Newsletter</h3>
+        <p>Get instant updates on market trends, tax updates, and regulatory filings.</p>
+        <form id="footerNewsletterForm">
+          <input type="email" placeholder="Email Address" required aria-label="Footer Email">
+          <button type="submit" class="btn btn-primary" style="width: 100%;">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Stackly Consulting Group. All rights reserved.</p>
+      <p>Licensed & Regulated by Financial Conduct Authority.</p>
+    </div>
+  </footer>
+
+  <!-- JS Scripts -->
+  <script src="js/script.js"></script>
+</body>
+</html>
