@@ -7,10 +7,10 @@
   --bg-card: #181c1f;
   --bg-card-hover: #20262a;
   
-  --accent-green: #4ade80;
-  --accent-green-hover: #22c55e;
-  --accent-green-glow: rgba(74, 222, 128, 0.2);
-  --accent-green-muted: #14532d;
+  --accent-green: #39FF14;
+  --accent-green-hover: #00e600;
+  --accent-green-glow: rgba(57, 255, 20, 0.2);
+  --accent-green-muted: #0d3a05;
   
   --text-primary: #ffffff;
   --text-secondary: #94a3b8;
@@ -97,7 +97,7 @@ input, button, select, textarea {
 }
 
 .section-padding {
-  padding: 8rem 0;
+  padding: 4.5rem 0;
 }
 
 .text-center {
